@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Baba ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg1:#fff6f2; --bg2:#ffe7ee; --card:rgba(255,255,255,.72); --ink:#6b3a4a; --soft:#a86a7d;
+  --pink:#f48fb1; --pink-d:#e66a99; --gold:#f5c97a; --shadow:0 18px 50px rgba(230,106,153,.22);
+  --script:'Great Vibes','Snell Roundhand','Brush Script MT',cursive;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Quicksand',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg1:#2b1a22; --bg2:#3a2030; --card:rgba(70,40,55,.6); --ink:#ffe3ec; --soft:#e7b3c5; --shadow:0 18px 50px rgba(0,0,0,.4);}}
+:root[data-theme="dark"]{--bg1:#2b1a22; --bg2:#3a2030; --card:rgba(70,40,55,.6); --ink:#ffe3ec; --soft:#e7b3c5; --shadow:0 18px 50px rgba(0,0,0,.4);}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:var(--serif);color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2));background-attachment:fixed;overflow-x:hidden;font-size:20px;line-height:1.7}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.fl{position:absolute;bottom:-40px;opacity:0;will-change:transform,opacity;animation:rise linear forwards}
+@keyframes rise{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}10%{opacity:.8}90%{opacity:.5}100%{transform:translate3d(var(--dx),-112vh,0) rotate(var(--r));opacity:0}}
+.star{position:absolute;color:var(--gold);animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+main{position:relative;z-index:1}
+section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 22px;text-align:center}
+.hero h1{font-family:var(--script);font-weight:400;font-size:clamp(64px,19vw,130px);line-height:1.05;margin:0;color:var(--pink-d);text-shadow:0 6px 24px rgba(244,143,177,.35);animation:pop 1.6s cubic-bezier(.2,.9,.3,1.2) both}
+.hero h1 span{display:inline-block;animation:beat 1.6s ease-in-out 1.6s infinite}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.85);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+.hero p{max-width:20em;font-style:italic;font-size:clamp(21px,5.4vw,28px);color:var(--soft);margin:18px 0 38px;animation:pop 1.6s .7s cubic-bezier(.2,.9,.3,1.2) both}
+.btn{font-family:var(--sans);font-weight:600;border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,#f9a8c4,var(--pink-d));border-radius:999px;box-shadow:0 10px 26px rgba(230,106,153,.4);transition:transform .25s,box-shadow .25s;touch-action:manipulation}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 16px 34px rgba(230,106,153,.5)}
+.btn:active{transform:scale(.96)}
+.hero .btn{font-size:20px;padding:15px 52px;letter-spacing:.08em;animation:pop 1.6s 1.2s both,glow 2.8s 2.8s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 14px rgba(244,143,177,.18),0 10px 26px rgba(230,106,153,.4)}}
+.hint{margin-top:40px;font-size:14px;font-family:var(--sans);color:var(--soft);opacity:.7;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 1.1s ease,transform 1.1s ease}
+.reveal.in{opacity:1;transform:none}
+.card{background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.6);border-radius:32px;box-shadow:var(--shadow);padding:38px 28px;max-width:560px;width:100%}
+.card h2,h2.t{font-family:var(--script);font-weight:400;font-size:clamp(44px,12vw,62px);color:var(--pink-d);margin:0 0 14px;line-height:1.1}
+.card p{margin:0 0 18px;font-size:clamp(20px,5vw,23px)}
+.card p.ask{font-weight:500;font-style:italic;color:var(--pink-d);font-size:clamp(23px,6vw,27px)}
+.sig{font-family:var(--script);font-size:38px;color:var(--pink-d);margin-top:10px}
+.love ul{list-style:none;padding:0;margin:10px 0 0;max-width:520px;width:100%;display:grid;gap:14px}
+.love li{background:var(--card);border:1px solid rgba(255,255,255,.6);border-radius:22px;padding:16px 20px;box-shadow:0 8px 24px rgba(230,106,153,.14);text-align:left;display:flex;gap:14px;align-items:center;font-size:20px;transition:transform .3s}
+.love li:hover{transform:translateX(6px) rotate(-.6deg)}
+.love li i{font-style:normal;font-size:26px;flex:none}
+.love li:nth-child(1){transition-delay:.05s}.love li:nth-child(2){transition-delay:.15s}.love li:nth-child(3){transition-delay:.25s}.love li:nth-child(4){transition-delay:.35s}.love li:nth-child(5){transition-delay:.45s}
+.final p{font-style:italic;font-size:clamp(21px,5.4vw,26px);color:var(--soft);max-width:19em;margin:0 0 30px}
+.final .btn{font-size:17px;padding:13px 30px}
+.modal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(120,50,80,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.modal.open{opacity:1;visibility:visible}
+.pop{background:linear-gradient(160deg,#fffaf6,#ffe3ec);color:#6b3a4a;border-radius:34px;padding:40px 28px 32px;max-width:430px;width:100%;text-align:center;box-shadow:0 30px 80px rgba(150,40,90,.4);transform:scale(.7) translateY(40px);transition:transform .7s cubic-bezier(.2,1.2,.3,1);position:relative}
+.modal.open .pop{transform:none}
+.pop .big{font-size:64px;display:block;animation:beat 1.4s ease-in-out infinite}
+.pop h3{font-family:var(--script);font-weight:400;font-size:40px;line-height:1.15;color:#e66a99;margin:6px 0 14px}
+.pop p{margin:0 0 12px;font-size:22px}
+.pop .btn{font-size:15px;padding:10px 26px;margin-top:8px}
+.burst{position:fixed;z-index:60;pointer-events:none;will-change:transform,opacity;animation:burst 1.8s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main>
+  <section class="hero" id="top">
+    <h1>Hey Baba <span>❤️</span></h1>
+    <p>I made something special for you… Please don’t ignore this</p>
+    <button class="btn" id="go">baba</button>
+    <div class="hint">scroll gently ↓</div>
+  </section>
+
+  <section id="sorry">
+    <div class="card reveal">
+      <h2>Baba ❤️</h2>
+      <p>I am genuinely sorry for everything I have done. I wish I had realised my mistakes earlier, but back then I was too immature to understand how much I was hurting you.</p>
+      <p class="ask">please give me one last chance please 🥺</p>
+      <p>You mean so much to me, Baba, and I don’t want to lose something so special because of my own mistakes.</p>
+      <div class="sig">I love you, Baba ❤️</div>
+    </div>
+  </section>
+
+  <section class="final" id="end">
+    <p class="reveal">I know I don’t deserve it, but please forgive me and give me one more chance please</p>
+    <button class="btn reveal" id="forgive">Forgive Me, Baba? 🥺❤️</button>
+  </section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Thank you">
+  <div class="pop">
+    <span class="big">💖</span>
+    <h3>Thank you for giving me a chance, Baba ❤️</h3>
+    <p>I promise I’ll never repeat this mistake again</p>
+    <p>I love you so much ❤️</p>
+    <button class="btn" id="close">close 🌷</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var sky=document.getElementById('sky'),H=['❤️','💗','💕','🩷','💖'],reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var r=function(a,b){return a+Math.random()*(b-a)};
+  for(var i=0;i<14;i++){var s=document.createElement('span');s.className='star';s.textContent='✦';
+    s.style.cssText='left:'+r(2,96)+'%;top:'+r(2,96)+'%;font-size:'+r(8,16)+'px;animation-delay:'+r(0,3)+'s';sky.appendChild(s)}
+  function heart(){
+    if(document.hidden||reduce)return;
+    var e=document.createElement('span');e.className='fl';e.textContent=H[Math.floor(r(0,H.length))];
+    var d=r(9,16);
+    e.style.cssText='left:'+r(0,96)+'%;font-size:'+r(14,30)+'px;animation-duration:'+d+'s;--dx:'+r(-60,60)+'px;--r:'+r(-40,40)+'deg';
+    sky.appendChild(e);setTimeout(function(){e.remove()},d*1000);
+  }
+  for(var k=0;k<6;k++)setTimeout(heart,k*350);
+  setInterval(heart,1100);
+  document.getElementById('go').onclick=function(){document.getElementById('sorry').scrollIntoView({behavior:reduce?'auto':'smooth'})};
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  var m=document.getElementById('modal');
+  function burst(){
+    var w=innerWidth,h=innerHeight;
+    for(var i=0;i<28;i++){
+      var e=document.createElement('span');e.className='burst';e.textContent=H[i%H.length];
+      var a=r(0,6.28),dist=r(120,Math.min(w,500)*.8);
+      e.style.cssText='left:'+w/2+'px;top:'+h/2+'px;font-size:'+r(16,32)+'px;--x:'+Math.cos(a)*dist+'px;--y:'+(Math.sin(a)*dist-80)+'px;--r:'+r(-90,90)+'deg';
+      document.body.appendChild(e);setTimeout(function(x){return function(){x.remove()}}(e),1900);
+    }
+  }
+  document.getElementById('forgive').onclick=function(){m.classList.add('open');burst();setTimeout(burst,700)};
+  function close(){m.classList.remove('open')}
+  document.getElementById('close').onclick=close;
+  m.addEventListener('click',function(e){if(e.target===m)close()});
+  addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
+</script>
+</body>
+</html>
